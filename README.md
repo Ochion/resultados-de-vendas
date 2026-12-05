@@ -54,7 +54,7 @@ O valor vendido corresponde aos preços dos produtos, sem frete. Não representa
 ## Como consultar ou reproduzir
 
 - `overview.png`: visão geral dos resultados.
-- `Resultados de Vendas.pbix`: painel para abrir no Power BI Desktop.
+- `Resultado de Vendas.pbix`: dashboard interativo.
 - `analise_de_vendas.sql`: preparação, validações e análises.
 
 Para reproduzir, baixe a base original e coloque os quatro arquivos abaixo em uma pasta chamada `dados`:
